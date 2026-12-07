@@ -1,0 +1,164 @@
+<resources>
+    <string name="app_name">行迹</string>
+    <string name="app_settings">设置</string>
+    <string name="app_history">历史记录</string>
+    <string name="app_author">Silas</string>
+    <string name="app_statement">仅供学习使用，否则后果自负！</string>
+    <string name="app_service_tips">行迹定位服务正在运行中</string>
+    <string name="app_error_network">网络不可用，请检查网络连接</string>
+    <string name="app_error_input">输入有误，请检查输入是否合法</string>
+    <string name="app_error_input_null">输入不能为空，请重新输入内容</string>
+    <string name="app_error_search">查找失败，请检查网络或定位</string>
+    <string name="app_error_location">请先选择位置</string>
+    <string name="app_error_dev">无法跳转到开发者选项，请先确保已开启开发者模式</string>
+    <string name="app_error_param">非法参数</string>
+    <string name="app_error_longitude">经度超出限制!\n取值：-180.0 ~ 180.0</string>
+    <string name="app_error_latitude">纬度超出限制!\n取值：-90.0 ~ 90.0</string>
+    <string name="app_search_null">没有匹配结果，请重新搜索</string>
+    <string name="app_search_tips">请输入查找内容</string>
+    <string name="app_location_ok">位置已传送</string>
+    <string name="app_location_copy">位置已复制到剪切板</string>
+    <string name="app_location_save">位置已保存</string>
+
+    <!-- 欢迎页 -->
+    <string name="welcome_btn_txt">配置地图</string>
+
+    <!-- 设置界面 -->
+    <string name="setting_group_move">移动</string>
+    <string name="setting_current_value">"当前值: "</string> <!-- 使用双引号以保留空格 -->
+    <string name="setting_joystick">摇杆类型</string>
+    <string name="setting_joystick_tips">重启摇杆后生效</string>
+    <string name="setting_walk">步行速度(米/秒)</string>
+    <string name="setting_walk_default">1.2</string>
+    <string name="setting_run">跑步速度(米/秒)</string>
+    <string name="setting_run_default">3.6</string>
+    <string name="setting_bike">驾驶速度(米/秒)</string>
+    <string name="setting_bike_default">10.0</string>
+    <string name="setting_altitude">海拔高度(米)</string>
+    <string name="setting_altitude_default">55.0</string>
+    <string name="setting_group_default_loc">默认虚拟位置与地图配置</string>
+    <string name="setting_baidu_ak">百度地图 AK (重启生效)</string>
+    <string name="setting_default_loc_enable">启用默认虚拟位置</string>
+    <string name="setting_default_loc_enable_summary">开启后打开应用自动定位并标记到预设的默认经纬度</string>
+    <string name="setting_default_lat">默认纬度 (BD-09)</string>
+    <string name="setting_default_lat_default">30.5366</string>
+    <string name="setting_default_lng">默认经度 (BD-09)</string>
+    <string name="setting_default_lng_default">114.3642</string>
+    <string name="setting_group_log">记录</string>
+    <string name="setting_log_off">关闭日志</string>
+    <string name="setting_pos_history">历史记录有效期(天)</string>
+    <string name="setting_group_about">关于</string>
+    <string name="setting_version">版本号</string>
+    <string name="setting_author">开发者</string>
+    <string name="setting_group_sys">系统</string>
+
+    <!-- 历史记录页面 -->
+    <string name="history_expiration">7</string>
+    <string name="history_location_default_name">地图位置</string>
+    <string name="history_idle">暂无历史记录</string>
+    <string name="history_delete_ok">删除成功！</string>
+    <string name="history_delete_error">删除记录失败</string>
+    <string name="history_error_location">定位失败，请手动选取定位点</string>
+    <string name="history_error_search">未搜索到指定内容</string>
+
+    <!-- 通知栏 -->
+    <string name="note_show">显示摇杆</string>
+    <string name="note_hide">隐藏摇杆</string>
+    <!-- 摇杆 -->
+    <string name="joystick_map_tips">搜索或点击地图位置</string>
+    <string name="joystick_history_tips">搜索或点击历史位置</string>
+    <string name="joystick_history">历史记录</string>
+    <string name="joystick_map">地图</string>
+    <string name="joystick_move">移动</string>
+    <string name="joystick_walk">步行</string>
+    <string name="joystick_run">跑步</string>
+    <string name="joystick_bike">自行车</string>
+    <!-- 导航页 -->
+    <string name="nav_drawer_open">打开导航菜单</string>
+    <string name="nav_drawer_close">关闭导航菜单</string>
+    <string name="nav_menu_history">历史记录</string>
+    <string name="nav_menu_settings">设置</string>
+    <string name="nav_menu_dev">开发人员选项</string>
+    <string name="nav_menu_more">更多</string>
+    <string name="nav_menu_feedback">问题反馈</string>
+    <string name="nav_menu_contact">联系作者</string>
+    <string name="nav_user_name">行迹</string>
+    <string name="nav_user_limit_info">仅供学习使用，否则后果自负!</string>
+
+    <!-- 主界面 -->
+    <string name="label_longitude">经度</string>
+    <string name="label_latitude">纬度</string>
+    <string name="input_position_ok">传送</string>
+    <string name="input_position_cancel">取消</string>
+    <string name="input_position_baidu">BD09 坐标系</string>
+    <string name="input_position_gps">GPS 坐标系</string>
+    <string name="input_button">输入位置</string>
+    <string name="cur_position">返回当前位置</string>
+    <string name="zoom_in">放大</string>
+    <string name="zoom_out">缩小</string>
+
+    <!-- 百度地图 -->
+    <string name="map_pic_sate">卫星图</string>
+    <string name="map_pic_normal">普通图</string>
+
+    <!-- AK 首次申领引导 -->
+    <string name="ak_guide_title">配置百度地图 AK</string>
+    <string name="ak_guide_steps">在百度地图开放平台创建「Android SDK」应用。将下方复制的包名和 SHA1 填入平台，再粘贴生成的 AK。</string>
+    <string name="ak_copy_pkg">复制包名</string>
+    <string name="ak_copy_sha1">复制 SHA1</string>
+    <string name="ak_open_console">去申请</string>
+    <string name="ak_input_hint">请在此粘贴你的百度地图 AK</string>
+    <string name="ak_save_and_enter">验证并进入地图</string>
+    <string name="ak_empty_error">请先输入有效的百度地图 AK</string>
+
+    <!-- 路线模式 -->
+    <string name="route_mode">路线模拟模式</string>
+    <string name="route_mode_once">单次执行</string>
+    <string name="route_mode_loop">一直循环</string>
+    <string name="route_mode_pingpong">往返循环</string>
+    <string name="route_speed_walk">步行</string>
+    <string name="route_speed_run">跑步</string>
+    <string name="route_speed_bike">骑行</string>
+    <string name="route_undo">撤销</string>
+    <string name="route_clear">清空</string>
+    <string name="route_presets">方案</string>
+    <string name="route_start">开始路线</string>
+    <string name="route_stop">停止路线</string>
+    <string name="route_tips_empty">点击地图依次添加路线航点（至少2个点）</string>
+
+    <!-- 更新 -->
+
+    <!-- 注册 -->
+
+    <string name="map_privacy_title">使用百度地图</string>
+    <string name="map_privacy_message">行迹接入百度地图，提供地图显示、地点搜索和设备定位。百度 SDK 可能处理设备、网络与位置信息。路线方案和地图 AK 保存在本机。允许后才会启动百度 SDK，设备位置权限会在你使用当前位置时申请。</string>
+    <string name="map_sdk_privacy">百度隐私说明</string>
+    <string name="map_privacy_decline">暂不同意</string>
+    <string name="map_privacy_accept">同意并继续</string>
+    <string name="ak_checking">正在验证地图 AK…</string>
+    <string name="ak_verify_error">鉴权失败（%1$d）。请检查 AK、包名和 SHA1 后重试。</string>
+    <string name="ak_network_error">验证超时或网络不可用，请稍后重试。</string>
+    <string name="ak_sdk_error">地图初始化失败，可以重新验证。</string>
+    <string name="ak_package_copied">已复制包名</string>
+    <string name="ak_sha1_copied">已复制当前 APK 的 SHA1</string>
+    <string name="ak_sha1_error">无法读取当前 APK 的签名指纹。</string>
+    <string name="ak_browser_unavailable">手机上没有可打开此链接的浏览器。</string>
+    <string name="ak_settings_configured">已配置，点此更换或重新验证</string>
+    <string name="ak_settings_missing">未配置，点此设置</string>
+    <string name="map_location_permission_optional">允许位置权限后可查看当前位置。手动选点和路线功能可以继续使用。</string>
+    <string name="map_open_settings">应用权限设置</string>
+    <string name="map_manual_position">手动输入的坐标</string>
+    <string name="map_invalid_coordinates">请输入有效坐标。经度范围为 −180 至 180，纬度范围为 −90 至 90。</string>
+    <string name="route_finished_holding">已到终点 · 仍在模拟</string>
+    <string name="route_ready_summary">已选 %1$d 个航点 · 总长约 %2$s</string>
+    <string name="route_running_summary">路线运行中 · %1$d 个航点 · %2$s</string>
+    <string name="map_toolbar_route">路线</string>
+    <string name="map_toolbar_input">输坐标</string>
+    <string name="map_toolbar_here">当前位置</string>
+    <string name="map_toolbar_plus">放大</string>
+    <string name="map_toolbar_minus">缩小</string>
+    <string name="route_confirm_clear">清空当前路线？已保存的方案可从「方案」中加载。</string>
+    <string name="map_start_fixed">开始定点模拟</string>
+    <string name="map_update_fixed">模拟到新位置</string>
+    <string name="welcome_credit" translatable="false">Powered By Silas</string>
+</resources>

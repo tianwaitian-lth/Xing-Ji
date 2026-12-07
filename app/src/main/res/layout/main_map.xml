@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".MainActivity"
+    tools:showIn="@layout/main_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.baidu.mapapi.map.MapView
+            android:id="@+id/bdMapView"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- 右上角地图类型切换卡片 -->
+        <RadioGroup
+            android:id="@+id/RadioGroupMapType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginEnd="12dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_floating_panel"
+            android:elevation="6dp"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp">
+
+            <RadioButton
+                android:id="@+id/mapNormal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                android:checked="true"
+                android:paddingEnd="6dp"
+                android:text="@string/map_pic_normal"
+                android:textColor="@color/colorPrimary"
+                android:textSize="13sp" />
+
+            <RadioButton
+                android:id="@+id/mapSatellite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                android:text="@string/map_pic_sate"
+                android:textColor="@color/colorPrimary"
+                android:textSize="13sp" />
+        </RadioGroup>
+
+        <!-- 右侧悬浮工具条 -->
+        <ScrollView
+            android:id="@+id/map_right_toolbar"
+            android:layout_width="64dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/RadioGroupMapType"
+            android:layout_above="@+id/route_panel"
+            android:layout_alignWithParentIfMissing="true"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:layout_marginEnd="10dp"
+            android:elevation="6dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_floating_panel"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp">
+
+                <ImageButton
+                    android:id="@+id/btn_route_mode"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/route_mode"
+                    app:srcCompat="@drawable/ic_route"
+                    app:tint="@color/colorPrimary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:text="@string/map_toolbar_route"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="11sp" />
+
+                <View
+                    android:layout_width="36dp"
+                    android:layout_height="1dp"
+                    android:background="#1A000000" />
+
+                <ImageButton
+                    android:id="@+id/input_pos"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/input_button"
+                    app:srcCompat="@drawable/ic_input"
+                    app:tint="@color/colorPrimary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:text="@string/map_toolbar_input"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="11sp" />
+
+                <View
+                    android:layout_width="36dp"
+                    android:layout_height="1dp"
+                    android:background="#1A000000" />
+
+                <ImageButton
+                    android:id="@+id/cur_position"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/cur_position"
+                    app:srcCompat="@drawable/ic_home_position"
+                    app:tint="@color/colorPrimary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:text="@string/map_toolbar_here"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="11sp" />
+
+                <View
+                    android:layout_width="36dp"
+                    android:layout_height="1dp"
+                    android:background="#1A000000" />
+
+                <ImageButton
+                    android:id="@+id/zoom_in"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/zoom_in"
+                    app:srcCompat="@drawable/ic_zoom_in"
+                    app:tint="@color/colorPrimary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:text="@string/map_toolbar_plus"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="11sp" />
+
+                <View
+                    android:layout_width="36dp"
+                    android:layout_height="1dp"
+                    android:background="#1A000000" />
+
+                <ImageButton
+                    android:id="@+id/zoom_out"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/zoom_out"
+                    app:srcCompat="@drawable/ic_zoom_out"
+                    app:tint="@color/colorPrimary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/map_toolbar_minus"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- 底部路线模拟控制卡片 -->
+        <LinearLayout
+            android:id="@id/route_panel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="22dp"
+            android:background="@drawable/bg_floating_panel"
+            android:elevation="10dp"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/route_status_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/route_tips_empty"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/route_loop_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/route_mode_once"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="1"
+                    android:checked="true"
+                    android:text="@string/route_mode_once"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/route_mode_loop"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="1"
+                    android:text="@string/route_mode_loop"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/route_mode_pingpong"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="1"
+                    android:text="@string/route_mode_pingpong"
+                    android:textSize="12sp" />
+            </RadioGroup>
+
+            <RadioGroup
+                android:id="@+id/route_speed_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/route_speed_walk"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="1"
+                    android:checked="true"
+                    android:text="@string/route_speed_walk"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/route_speed_run"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="1"
+                    android:text="@string/route_speed_run"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/route_speed_bike"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="1"
+                    android:text="@string/route_speed_bike"
+                    android:textSize="12sp" />
+            </RadioGroup>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_route_undo"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="0.9"
+                    android:text="@string/route_undo"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="13sp" />
+
+                <Button
+                    android:id="@+id/btn_route_clear"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="0.9"
+                    android:text="@string/route_clear"
+                    android:textColor="#D97706"
+                    android:textSize="13sp" />
+
+                <Button
+                    android:id="@+id/btn_route_presets"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="0.9"
+                    android:text="@string/route_presets"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="13sp" />
+
+                <Button
+                    android:id="@+id/btn_route_toggle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_weight="1.5"
+                    android:backgroundTint="@color/colorPrimary"
+                    android:text="@string/route_start"
+                    android:textColor="@color/white"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:gravity="center_horizontal|center_vertical"
+            android:text="@string/app_statement"
+            android:textSize="10sp"
+            tools:ignore="SmallSp" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
